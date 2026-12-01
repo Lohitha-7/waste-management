@@ -1,0 +1,6 @@
+{
+  "name": "WasteWise",
+  "description": "Intelligent municipal waste management platform with photo-based AI triage, live fleet tracking, route optimization, and predictive collection priority.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
